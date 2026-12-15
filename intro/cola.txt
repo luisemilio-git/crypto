@@ -1,0 +1,19 @@
+# transforma hex em bytes
+bytes.fromhex("string em hex")
+
+# converte string p hex
+bytes.hex(str, sep=" ")
+
+# converte decimal p ascii
+chr(int)
+
+# converte letra p decimal correspondente em ascii
+ord("letra")
+
+# converte inteiro p bytes ou vice-versa
+from Crypto.Util.number import *
+long_to_bytes(int)
+bytes_to_long(bytes)
+
+# codifica bytes em base64       .decode() transforma em string
+base64.b64encode(bytes).decode()
